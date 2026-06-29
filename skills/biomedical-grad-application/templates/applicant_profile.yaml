@@ -1,0 +1,96 @@
+applicant:
+  basic_info:
+    current_university:
+    current_country_or_region:
+    degree_level:
+    major:
+    expected_graduation:
+    target_degree:
+    target_start_year:
+
+  academic_background:
+    gpa:
+    ranking:
+    relevant_courses:
+      -
+    honors_awards:
+      -
+
+  research_profile:
+    research_interests:
+      -
+    keywords:
+      -
+    publications:
+      - title:
+        journal:
+        status:
+        author_position:
+        year:
+        doi_or_link:
+    manuscripts:
+      - title:
+        status:
+        target_journal:
+        author_position:
+    research_projects:
+      - title:
+        field:
+        methods:
+        user_contribution:
+        outputs:
+
+  skills:
+    wet_lab:
+      -
+    dry_lab:
+      -
+    computational:
+      -
+    clinical:
+      -
+    other:
+      -
+
+  recommendation_letters:
+    recommenders:
+      - title:
+        institution:
+        relationship:
+        strength:
+        international_recognition:
+    has_overseas_recommender:
+
+  language_tests:
+    toefl:
+    ielts:
+    gre:
+    other:
+
+  experience:
+    internships:
+      -
+    hospital_or_clinical_experience:
+      -
+    industry_experience:
+      -
+    exchange_or_overseas_experience:
+      -
+
+  preferences:
+    target_regions:
+      -
+    funding_required:
+    career_goal:
+    preferred_research_style:
+      - basic research
+      - translational research
+      - clinical research
+      - computational research
+      - AI for medicine
+    regions_to_avoid:
+      -
+    other_constraints:
+
+  notes:
+    additional_information:

@@ -1,0 +1,123 @@
+applicant:
+  basic_info:
+    current_university: Example Medical University
+    current_country_or_region: China
+    degree_level: Master's student
+    major: Biomedical Sciences
+    expected_graduation: 2027
+    target_degree: PhD
+    target_start_year: 2027 or 2028
+
+  academic_background:
+    gpa: Not provided
+    ranking: Top 20% if confirmed
+    relevant_courses:
+      - Molecular Biology
+      - Pathophysiology
+      - Biostatistics
+    honors_awards:
+      - University scholarship, if confirmed
+
+  research_profile:
+    research_interests:
+      - cardiovascular disease
+      - metabolic remodeling
+      - diabetic cardiomyopathy
+      - heart failure
+      - multi-omics
+    keywords:
+      - diabetic cardiomyopathy
+      - cardiac metabolism
+      - proteomics
+      - metabolomics
+      - mitochondrial dysfunction
+      - fibrosis
+    publications:
+      - title: Example published paper title
+        journal: Example Journal
+        status: published
+        author_position: co-first author
+        year: 2025
+        doi_or_link: DOI or link if available
+    manuscripts:
+      - title: Integrated proteomic and metabolomic analysis of early diabetic cardiomyopathy
+        status: under review
+        target_journal: Example biomedical journal
+        author_position: first author
+    research_projects:
+      - title: Multi-omics analysis of diabetic cardiomyopathy in a rat model
+        field: Cardiovascular metabolism
+        methods: proteomics, metabolomics, western blot, immunofluorescence, animal model
+        user_contribution: experimental design, data interpretation, manuscript writing
+        outputs: manuscript under review
+
+  skills:
+    wet_lab:
+      - western blot
+      - immunofluorescence
+      - animal model
+      - histology
+      - qRT-PCR
+    dry_lab:
+      - proteomics data interpretation
+      - metabolomics data interpretation
+      - pathway enrichment analysis
+    computational:
+      - R basics
+      - Python basics
+      - bioinformatics workflow supervision
+    clinical:
+      - basic hospital research exposure
+    other:
+      - scientific writing
+
+  recommendation_letters:
+    recommenders:
+      - title: Professor
+        institution: Example Medical University
+        relationship: Master's supervisor
+        strength: strong if confirmed
+        international_recognition: moderate
+      - title: Associate Professor
+        institution: Example Hospital
+        relationship: project collaborator
+        strength: moderate
+        international_recognition: unclear
+    has_overseas_recommender: false
+
+  language_tests:
+    toefl: Not available yet
+    ielts: Not available yet
+    gre: Not planned or optional
+    other:
+
+  experience:
+    internships:
+      - Not provided
+    hospital_or_clinical_experience:
+      - biomedical research in hospital-affiliated laboratory
+    industry_experience:
+      - Not provided
+    exchange_or_overseas_experience:
+      - Not provided
+
+  preferences:
+    target_regions:
+      - United States
+      - Canada
+      - United Kingdom
+      - Singapore
+      - Australia
+    funding_required: true
+    career_goal: biomedical research, translational medicine, biotech or academia
+    preferred_research_style:
+      - translational research
+      - basic research
+      - computational research
+      - AI for medicine
+    regions_to_avoid:
+      - Not provided
+    other_constraints: Need full funding if possible
+
+  notes:
+    additional_information: This is a fictional example profile for demonstration only.
